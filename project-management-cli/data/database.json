@@ -1,0 +1,31 @@
+{
+    "users": [
+        {
+            "id": "c8e74698-256c-4344-9298-0e5c2373e842",
+            "name": "Alex",
+            "email": "alex@gmail.com",
+            "projects": [
+                {
+                    "id": "24f586f8-db7d-4c76-b8c9-3ad4d21d34f3",
+                    "title": "CLI Tool",
+                    "description": "Final Lab",
+                    "due_date": "2026-12-01",
+                    "tasks": [
+                        {
+                            "id": "5bed7f76-e006-458a-a772-25ef50c9cbbd",
+                            "title": "Implement feature",
+                            "assigned_to": "Alex",
+                            "status": "Pending"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "0a63a6fa-937b-4e99-a0a9-fb3a543565e4",
+            "name": "Alex",
+            "email": "alex@gmail.com",
+            "projects": []
+        }
+    ]
+}
